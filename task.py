@@ -25,7 +25,7 @@ elif d == '/':
     b = float(input('Введите второе число'))  
     if b != 0:     
         print(a/b)
-    else:
+    else: 
         print('На ноль делить нельзя!')
 elif d == '//':
     a = float(input('Введите первое число'))
